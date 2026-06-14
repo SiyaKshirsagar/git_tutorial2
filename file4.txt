@@ -1,0 +1,2 @@
+Here we are adding all the commands of git
+
